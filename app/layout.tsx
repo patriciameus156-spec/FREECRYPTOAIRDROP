@@ -2,6 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Manrope } from "next/font/google"
 import { SiteCaptchaGate } from "@/components/site-captcha-gate"
+import { SpeedInsights } from "@/components/speed-insights"
 import "./globals.css"
 
 const geist = Geist({
@@ -31,6 +32,7 @@ export default function RootLayout({
     <html lang="en" className={`${geist.variable} ${manrope.variable} antialiased dark`}>
       <body>
         <SiteCaptchaGate>{children}</SiteCaptchaGate>
+        <SpeedInsights />
       </body>
     </html>
   )
