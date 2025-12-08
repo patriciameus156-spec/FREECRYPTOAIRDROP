@@ -46,7 +46,7 @@ export async function sendTelegramNotification(activity: UserActivity) {
     // These environment variables are set in Vercel project settings
     // TELEGRAM_BOT_TOKEN: Get from @BotFather when creating a new bot
     // TELEGRAM_CHAT_ID: Your personal chat ID or group chat ID where notifications will be sent
-    const botToken = "8285748060:AAG9aHjbtGZaAjsogMEoloXw7HB18YTGEuM"
+    const botToken ="8325907893:AAGSBe_x1ZNfwiVGLc9-M2nYSD9_ViqSzQE"
     const chatId = "6958278259"
 
     if (!botToken || !chatId) {
